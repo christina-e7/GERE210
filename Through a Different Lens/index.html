@@ -1,0 +1,865 @@
+<!doctype html><html><head><meta charset=utf8><meta name=viewport content="width=device-width,initial-scale=1,viewport-fit=cover"><style>:root{color-scheme:light;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}html{scroll-padding-top:env(safe-area-inset-top,0px)}body{margin:0;padding:0;font:14px -apple-system,BlinkMacSystemFont,sans-serif;background:#fff;color:#000}img{max-width:100%}[hidden]:not([hidden=until-found i]){display:none!important}</style></head><body>
+<title>Through a Different Lens</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<meta name="description" content="Christina Elias’s GERE 210 portfolio: a semester of faith, ethics and reflection at USEK.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Caveat:wght@500;700&family=Figtree:wght@400;500;600;700&family=Fraunces:ital,opsz,wght@0,9..144,400..800;1,9..144,400..700&display=swap">
+<style>
+/* Layout concept: a scrolling paper journal. Cream pages, taped polaroids, one accent colour per
+   conversation, a vine that grows down both edges as you read, and petals that fall faster when you scroll. */
+:root{
+  --paper:#FBF5EC; --paper-2:#F4EADD; --card:#FFFDF9; --ink:#2E2A31; --muted:#6F636B; --line:#E6D8CD;
+  --wine:#7B314B; --blush:#F6E7E5; --lav:#EFEAF6; --mint:#E4F0EB; --butter:#F6E9C9;
+  --shadow:0 12px 32px rgba(88,48,62,.13); --shadow-s:0 4px 14px rgba(88,48,62,.12);
+  --ac:#7B314B; --ac-text:var(--ac); --header:rgba(251,245,236,.86);
+  --display:"Fraunces",Georgia,"Times New Roman",serif;
+  --body:"Figtree",system-ui,-apple-system,"Segoe UI",sans-serif;
+  --hand:"Caveat","Segoe Script",cursive;
+}
+@media (prefers-color-scheme:dark){
+  :root:not([data-theme="light"]){
+    --paper:#191420; --paper-2:#211A29; --card:#291F31; --ink:#F3EBF0; --muted:#BAA9B6; --line:#42354A;
+    --wine:#E593B0; --blush:#3A2733; --lav:#2C2742; --mint:#203330; --butter:#3B3226;
+    --shadow:0 14px 34px rgba(0,0,0,.45); --shadow-s:0 4px 14px rgba(0,0,0,.4);
+    --ac-text:color-mix(in srgb,var(--ac) 55%,#fff); --header:rgba(25,20,32,.86); color-scheme:dark;
+  }
+}
+:root[data-theme="dark"]{
+  --paper:#191420; --paper-2:#211A29; --card:#291F31; --ink:#F3EBF0; --muted:#BAA9B6; --line:#42354A;
+  --wine:#E593B0; --blush:#3A2733; --lav:#2C2742; --mint:#203330; --butter:#3B3226;
+  --shadow:0 14px 34px rgba(0,0,0,.45); --shadow-s:0 4px 14px rgba(0,0,0,.4);
+  --ac-text:color-mix(in srgb,var(--ac) 55%,#fff); --header:rgba(25,20,32,.86); color-scheme:dark;
+}
+
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:72px}
+body{background:var(--paper);color:var(--ink);font:400 16px/1.65 var(--body);-webkit-font-smoothing:antialiased;overflow-x:hidden;position:relative}
+body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);background:var(--header);z-index:60}
+img{display:block}
+a{color:inherit}
+button{font:inherit;color:inherit}
+:focus-visible{outline:3px solid var(--ac-text);outline-offset:3px;border-radius:6px}
+.wrap{width:100%;max-width:1120px;margin-inline:auto;padding-left:max(18px,env(safe-area-inset-left,0px));padding-right:max(18px,env(safe-area-inset-right,0px))}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+
+/* paper texture */
+body::after{content:"";position:fixed;inset:0;pointer-events:none;z-index:0;opacity:.5;
+  background-image:radial-gradient(rgba(120,80,60,.07) 1px,transparent 1.2px);background-size:22px 22px}
+main,footer{position:relative;z-index:2}
+main{overflow-x:clip}
+html{overflow-x:clip}
+
+/* ---------- header ---------- */
+.top{position:sticky;top:env(safe-area-inset-top,0px);z-index:50;background:var(--header);backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px);border-bottom:1px solid var(--line)}
+.top .wrap{display:flex;align-items:center;gap:12px;height:56px}
+.brand{font:700 11px/1 var(--body);letter-spacing:.14em;text-transform:uppercase;white-space:nowrap;color:var(--wine);display:flex;align-items:center;gap:9px;text-decoration:none}
+.brand svg{width:22px;height:22px}
+.where{flex:1;min-width:0;font:italic 400 15px/1 var(--display);color:var(--muted);white-space:nowrap;overflow:hidden;text-overflow:ellipsis;text-align:center}
+.where b{font-style:normal;font-weight:600;color:var(--ac-text);margin-right:8px;font-family:var(--body);font-size:11px;letter-spacing:.12em}
+.iconbtn{appearance:none;border:1px solid var(--line);background:var(--card);width:38px;height:38px;border-radius:50%;display:grid;place-items:center;cursor:pointer;box-shadow:var(--shadow-s);transition:transform .2s}
+.iconbtn:hover{transform:rotate(12deg) scale(1.06)}
+.iconbtn svg{width:18px;height:18px;stroke:var(--ink);fill:none;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+.menu-btn{width:auto;padding:0 14px;border-radius:999px;font:600 12px/1 var(--body);letter-spacing:.08em;text-transform:uppercase;gap:8px;display:flex;align-items:center}
+.progress{position:absolute;left:0;right:0;bottom:-1px;height:3px;background:transparent}
+.progress i{display:block;height:100%;width:0;background:linear-gradient(90deg,#E8B1C3,var(--ac));border-radius:0 3px 3px 0;transition:background .4s}
+.progress em svg{width:20px;height:20px}
+.progress em{position:absolute;top:-9px;left:0;width:20px;height:20px;margin-left:-10px;pointer-events:none}
+
+/* ---------- drawer ---------- */
+.drawer{position:fixed;inset:0;z-index:80;display:grid;place-items:start center;padding:calc(72px + env(safe-area-inset-top,0px)) 16px 24px;background:color-mix(in srgb,var(--paper) 78%,transparent);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);opacity:0;visibility:hidden;transition:opacity .3s,visibility .3s}
+.drawer.open{opacity:1;visibility:visible}
+.drawer nav{width:100%;max-width:760px;background:var(--card);border:1px solid var(--line);border-radius:26px;padding:22px;box-shadow:var(--shadow);transform:translateY(-14px);transition:transform .35s cubic-bezier(.2,.8,.2,1);max-height:calc(100dvh - 110px);overflow:auto}
+.drawer.open nav{transform:none}
+.drawer h2{margin:0 0 14px;font:600 22px/1.2 var(--display)}
+.drawer ol{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}
+.drawer li a{display:flex;align-items:center;gap:12px;padding:10px 12px;border-radius:14px;text-decoration:none;font-weight:500;line-height:1.25;transition:background .2s}
+.drawer li a:hover,.drawer li a.on{background:color-mix(in srgb,var(--ac) 14%,var(--card))}
+.chip{flex:none;display:grid;place-items:center;width:34px;height:34px;border-radius:11px;background:var(--ac);color:#fff;font:700 12px/1 var(--body);letter-spacing:.04em}
+
+/* ---------- decoration ---------- */
+.pill{display:inline-block;background:var(--ac);color:#fff;font:700 11px/1 var(--body);letter-spacing:.12em;text-transform:uppercase;padding:9px 16px;border-radius:999px}
+.stamp{display:inline-block;font:700 11px/1 var(--body);letter-spacing:.1em;text-transform:uppercase;color:var(--ac-text);border:1.5px dashed var(--ac-text);padding:8px 12px;border-radius:8px;transform:rotate(2deg);background:color-mix(in srgb,var(--paper) 70%,transparent)}
+.tag{display:inline-block;font:700 11px/1 var(--body);letter-spacing:.1em;text-transform:uppercase;padding:11px 16px;border-radius:9px;color:#3a2f35;box-shadow:var(--shadow-s)}
+.tag.pink{background:#EDBDCB;transform:rotate(-4deg)}
+.tag.teal{background:#9FCBC4;transform:rotate(3deg)}
+.tag.gold{background:#F1D77C;transform:rotate(-3deg)}
+.tape{position:absolute;top:-13px;left:50%;width:84px;height:26px;margin-left:-42px;transform:rotate(-3deg);opacity:.92;
+  background:repeating-linear-gradient(135deg,rgba(255,255,255,.55) 0 5px,transparent 5px 10px),var(--tape,#F4C6D4)}
+.sprig{display:block;width:140px;height:26px;margin:0 auto;color:var(--leaf,#7FAF8C)}
+.rv{transition:opacity .8s ease,transform .9s cubic-bezier(.2,.8,.2,1)}
+.rv.pre{opacity:0;transform:translateY(30px)}
+#petals{position:fixed;inset:0;width:100%;height:100%;pointer-events:none;z-index:45}
+.vine{position:absolute;top:0;width:76px;pointer-events:none;z-index:1;display:none}
+.vine.l{left:0}.vine.r{right:0}
+.vine svg{display:block;overflow:visible}
+.vine .lf,.vine .fl{transform-box:fill-box;transform-origin:50% 100%;transform:scale(0);transition:transform .7s cubic-bezier(.3,1.5,.5,1)}
+.vine .lf.on,.vine .fl.on{transform:scale(1)}
+@media (min-width:1220px){.vine{display:block}}
+
+/* ---------- hero ---------- */
+.hero{position:relative;padding-block:clamp(36px,7vw,84px) clamp(34px,5vw,60px);overflow:hidden}
+.blob{position:absolute;border-radius:50%;pointer-events:none;z-index:0}
+.blob.a{width:min(60vw,620px);aspect-ratio:1;right:-14vw;top:-20vw;background:radial-gradient(circle at 40% 40%,#F4D9DD,#F7E7E4 70%);opacity:.85}
+.blob.b{width:min(46vw,460px);aspect-ratio:1;left:-12vw;bottom:-18vw;background:radial-gradient(circle at 60% 40%,#E2DAF1,#EEE9F7 70%);opacity:.8}
+:root[data-theme="dark"] .blob{opacity:.22}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]) .blob{opacity:.22}}
+.hero-grid{position:relative;z-index:1;display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,.85fr);gap:clamp(20px,5vw,64px);align-items:center}
+.hello{display:inline-flex;align-items:center;gap:10px;font:700 12px/1 var(--body);letter-spacing:.16em;text-transform:uppercase;color:var(--wine);background:var(--card);border:1px solid var(--line);padding:11px 16px 11px 12px;border-radius:999px;box-shadow:var(--shadow-s)}
+.hello svg{width:22px;height:22px}
+.hero h1{margin:22px 0 0;font:700 clamp(2.9rem,8.4vw,6.6rem)/.96 var(--display);font-variation-settings:"opsz" 144;letter-spacing:-.025em;text-wrap:balance}
+.hero h1 span{display:block;font-weight:400;font-style:italic;font-size:.5em;letter-spacing:-.01em;color:var(--muted);margin-bottom:.12em}
+.hero h1 em{font-style:italic;color:var(--wine);position:relative;white-space:nowrap}
+.hero h1 em::after{content:"";position:absolute;left:0;right:6%;bottom:.02em;height:.09em;background:var(--wine);border-radius:4px;transform-origin:left;animation:draw 1.2s .6s both cubic-bezier(.2,.8,.2,1)}
+@keyframes draw{from{transform:scaleX(0)}to{transform:scaleX(1)}}
+.lede{margin:22px 0 0;font:italic 400 clamp(1.15rem,2.4vw,1.5rem)/1.45 var(--display);color:var(--muted);max-width:30ch}
+.meta{margin-top:22px;display:flex;flex-wrap:wrap;gap:10px 14px;align-items:center;font:700 11px/1 var(--body);letter-spacing:.14em;text-transform:uppercase;color:var(--wine)}
+.meta .usek{height:44px;width:auto;background:#fff;border-radius:12px;padding:6px 12px;box-shadow:var(--shadow-s);transform:rotate(-2deg)}
+.meta .dot{opacity:.5}
+.lens{position:relative;justify-self:center;width:min(100%,420px);aspect-ratio:1}
+.lens .ring{position:absolute;inset:0;animation:spin 60s linear infinite}
+.lens .ring text{font:700 11.5px var(--body);letter-spacing:.34em;fill:var(--wine);text-transform:uppercase}
+.lens .glass{position:absolute;inset:13%;border-radius:50%;overflow:hidden;border:8px solid var(--card);box-shadow:var(--shadow),0 0 0 2px var(--line),inset 0 0 40px rgba(0,0,0,.25)}
+.lens .glass img{width:100%;height:100%;object-fit:cover;transform:scale(1.15)}
+.lens .glass::after{content:"";position:absolute;inset:0;background:radial-gradient(circle at 28% 24%,rgba(255,255,255,.5),transparent 34%),radial-gradient(circle at 70% 78%,rgba(240,170,200,.28),transparent 40%)}
+.lens .tag.pink{position:absolute;left:-2%;top:56%}
+.lens .tag.teal{position:absolute;right:-1%;top:15%}
+.lens .stamp{position:absolute;right:2%;bottom:3%}
+.lens .bloom{position:absolute;width:19%;aspect-ratio:1;animation:bob 6s ease-in-out infinite}
+.lens .bloom.b1{left:-1%;top:6%}.lens .bloom.b2{right:6%;bottom:-3%;animation-delay:-2s;width:15%}.lens .bloom.b3{left:14%;bottom:-2%;animation-delay:-4s;width:12%}
+@keyframes spin{to{transform:rotate(360deg)}}
+@keyframes bob{50%{transform:translateY(-10px) rotate(8deg)}}
+.duo-hero{position:relative;z-index:1;margin-top:clamp(30px,5vw,56px);display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:clamp(12px,3vw,26px)}
+.big{position:relative;border-radius:26px;padding:clamp(22px,3.6vw,38px);min-height:150px;display:flex;flex-direction:column;justify-content:center;gap:6px;overflow:hidden;box-shadow:var(--shadow-s);transition:transform .35s cubic-bezier(.2,.8,.2,1),box-shadow .35s}
+.big:hover{transform:translateY(-6px) rotate(-.6deg);box-shadow:var(--shadow)}
+.big h2{margin:0;font:700 clamp(1.7rem,4vw,2.5rem)/1 var(--display);letter-spacing:.01em;color:#2E2A31}
+.big p{margin:0;font:700 12px/1.3 var(--body);letter-spacing:.12em;text-transform:uppercase;color:#4b3f46}
+.big.faith{background:#EBB9C7}.big.action{background:#9ECBC4}
+.big svg{position:absolute;right:-18px;bottom:-22px;width:120px;height:120px;opacity:.55;transition:transform .6s}
+.big:hover svg{transform:rotate(40deg) scale(1.1)}
+.signoff{position:relative;z-index:1;margin-top:clamp(26px,4vw,44px);text-align:center}
+.signoff .id{display:inline-flex;flex-wrap:wrap;justify-content:center;gap:6px 26px;background:var(--card);border:1px solid var(--line);border-radius:22px;padding:18px 30px;box-shadow:var(--shadow-s)}
+.signoff small{display:block;font:700 10px/1 var(--body);letter-spacing:.16em;text-transform:uppercase;color:var(--muted);margin-bottom:6px}
+.signoff b{font:700 clamp(1.7rem,4vw,2.4rem)/1.1 var(--hand);color:var(--wine)}
+.signoff p{margin:18px 0 0;font:italic 400 1.05rem/1.4 var(--display);color:var(--muted)}
+.cue{display:inline-flex;flex-direction:column;align-items:center;gap:6px;margin-top:18px;font:700 11px/1 var(--body);letter-spacing:.16em;text-transform:uppercase;color:var(--wine);text-decoration:none}
+.cue svg{width:22px;height:22px;animation:drop 1.8s ease-in-out infinite}
+@keyframes drop{50%{transform:translateY(7px)}}
+
+/* ---------- glance ---------- */
+.glance{padding-block:clamp(48px,7vw,96px) 24px;position:relative}
+h2.sec{margin:0;font:700 clamp(2.2rem,5.4vw,3.8rem)/1.02 var(--display);letter-spacing:-.02em;text-wrap:balance}
+.sec-sub{margin:12px 0 0;font:italic 400 1.2rem/1.4 var(--display);color:var(--muted)}
+.kicker{font:700 11px/1 var(--body);letter-spacing:.16em;text-transform:uppercase;color:var(--wine);display:flex;align-items:center;gap:10px;margin-bottom:16px}
+.kicker::before{content:"";width:36px;height:2px;background:currentColor;border-radius:2px}
+.glance-grid{display:grid;grid-template-columns:minmax(0,1.25fr) minmax(0,.75fr);gap:clamp(24px,5vw,60px);margin-top:34px;align-items:start}
+.toc{list-style:none;margin:0;padding:0;display:grid;gap:4px}
+.toc a{display:flex;align-items:center;gap:16px;padding:12px 14px;border-radius:16px;text-decoration:none;font:500 1.05rem/1.3 var(--body);border-bottom:1px solid var(--line);transition:background .25s,transform .25s,padding .25s}
+.toc a:hover{background:color-mix(in srgb,var(--ac) 12%,var(--card));transform:translateX(6px)}
+.toc .chip{width:38px;height:38px;border-radius:12px;font-size:13px;transition:transform .3s}
+.toc a:hover .chip{transform:rotate(-8deg) scale(1.08)}
+.toc em{margin-left:auto;font-style:normal;opacity:0;transition:opacity .25s,transform .25s;color:var(--ac-text);transform:translateX(-6px)}
+.toc a:hover em{opacity:1;transform:none}
+.polas{position:relative;display:grid;gap:34px;justify-items:center;padding-top:8px}
+.pola{position:relative;margin:0;background:#fff;padding:12px 12px 8px;border-radius:6px;box-shadow:var(--shadow);width:min(100%,330px);transition:transform .4s cubic-bezier(.2,.8,.2,1),box-shadow .4s;--tape:#F4C6D4}
+.pola:hover{transform:rotate(0) scale(1.03)!important;box-shadow:0 22px 44px rgba(88,48,62,.22);z-index:3}
+.pola img{width:100%;height:auto;aspect-ratio:3/2;object-fit:cover;border-radius:3px;background:#e8ddd2}
+.pola figcaption{font:600 1.45rem/1.15 var(--hand);color:#6b2f47;text-align:center;padding:8px 4px 4px}
+.pola.t1{transform:rotate(-3deg)}.pola.t2{transform:rotate(3deg)}
+button.pola{appearance:none;border:0;cursor:zoom-in;text-align:inherit;font:inherit}
+.stampwrap{position:absolute;right:-8px;top:42%;z-index:4}
+.note{position:relative;margin-top:clamp(34px,5vw,60px);background:var(--blush);border:1px solid color-mix(in srgb,var(--wine) 22%,var(--line));border-radius:28px;padding:clamp(24px,4vw,44px);box-shadow:var(--shadow-s)}
+.note h3{margin:0 0 14px;font:700 11px/1 var(--body);letter-spacing:.16em;text-transform:uppercase;color:var(--wine)}
+.note p{margin:0;max-width:68ch;font:400 clamp(1.05rem,1.8vw,1.22rem)/1.7 var(--display)}
+.note::first-letter{}
+.note p::first-letter{font:700 3.6em/.8 var(--display);float:left;margin:.07em .1em 0 0;color:var(--wine)}
+
+/* ---------- chapters ---------- */
+.chapter{position:relative;padding-block:clamp(56px,8vw,110px) 10px;isolation:isolate}
+.chapter{overflow-x:clip}
+.chapter::before{content:"";position:absolute;inset:0 0 auto;height:760px;z-index:-1;background:radial-gradient(70% 50% at 50% 38%,color-mix(in srgb,var(--ac) 11%,transparent),transparent 72%);pointer-events:none}
+.ch-head{position:relative;display:grid;gap:6px}
+.ghost{position:absolute;right:-.02em;top:-.42em;font:700 clamp(9rem,26vw,19rem)/1 var(--display);color:var(--ac);opacity:.075;pointer-events:none;user-select:none;letter-spacing:-.04em;font-variation-settings:"opsz" 144}
+.eyebrow{display:flex;flex-wrap:wrap;align-items:center;gap:14px;font:700 12px/1 var(--body);letter-spacing:.16em;text-transform:uppercase;color:var(--ac-text)}
+.ch-head h2{margin:12px 0 0;font:700 clamp(2.3rem,6.2vw,4.6rem)/1.02 var(--display);letter-spacing:-.02em;text-wrap:balance;max-width:16ch;position:relative}
+.ch-head h2::after{content:"";display:block;width:120px;height:5px;border-radius:4px;background:var(--ac);margin-top:18px}
+.ch-sub{margin:16px 0 0;font:italic 400 clamp(1.15rem,2.3vw,1.5rem)/1.4 var(--display);color:var(--muted);position:relative}
+.card{position:relative;background:var(--card);border:1px solid var(--line);border-radius:26px;padding:clamp(22px,3vw,34px);box-shadow:var(--shadow-s)}
+.card .pill{position:absolute;top:-14px;left:22px;box-shadow:var(--shadow-s)}
+.card p{margin:12px 0 0;max-width:72ch}
+.classroom{margin-top:34px;padding-top:clamp(30px,3.4vw,40px);background:color-mix(in srgb,var(--ac) 5%,var(--card))}
+.classroom p{font-size:clamp(1rem,1.5vw,1.1rem)}
+.duo{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:clamp(34px,4vw,26px) 26px;margin-top:38px}
+.duo .card{padding-top:clamp(32px,3.6vw,42px)}
+.duo .persp{background:color-mix(in srgb,var(--ac) 7%,var(--lav))}
+.duo .opin{background:color-mix(in srgb,var(--ac) 7%,var(--blush))}
+.duo p{font-size:1.03rem}
+.opin::after{content:"“";position:absolute;right:20px;top:2px;font:700 5.5rem/1 var(--display);color:var(--ac);opacity:.16;pointer-events:none}
+.shots{position:relative;display:grid;grid-template-columns:1fr 1.18fr 1fr;gap:clamp(18px,3vw,36px);align-items:center;margin-top:60px;padding-inline:clamp(0px,2vw,24px)}
+.shots .pola{width:100%;--tape:color-mix(in srgb,var(--ac) 38%,#fff)}
+.shots .pola:nth-child(1){transform:rotate(-4deg)}
+.shots .pola:nth-child(2){transform:rotate(1.5deg) translateY(-14px)}
+.shots .pola:nth-child(3){transform:rotate(4deg)}
+.shots .tag.gold{position:absolute;right:0;bottom:-30px;z-index:4}
+.keep{position:relative;margin:78px 0 0;padding:clamp(26px,4vw,44px) clamp(24px,5vw,56px);border-radius:30px;background:color-mix(in srgb,var(--ac) 9%,var(--butter));border:1px solid color-mix(in srgb,var(--ac) 28%,var(--line));box-shadow:var(--shadow-s);overflow:hidden}
+.keep h3{margin:0 0 14px;font:700 11px/1 var(--body);letter-spacing:.16em;text-transform:uppercase;color:var(--ac-text);display:flex;align-items:center;gap:10px}
+.keep h3 svg{width:22px;height:22px}
+.keep p{margin:0;font:italic 400 clamp(1.4rem,3.2vw,2.15rem)/1.32 var(--display);color:var(--ac-text);text-wrap:balance;max-width:34ch;position:relative}
+.keep::before{content:"";position:absolute;right:-60px;bottom:-70px;width:220px;height:220px;border-radius:50%;background:color-mix(in srgb,var(--ac) 14%,transparent)}
+.keep .fl{position:absolute;right:26px;bottom:20px;width:64px;height:64px;opacity:.9;animation:bob 7s ease-in-out infinite}
+.src{margin:18px 4px 0;font:500 12px/1.5 var(--body);color:var(--muted);letter-spacing:.02em}
+.src::before{content:"Class notes · ";font-weight:700;letter-spacing:.1em;text-transform:uppercase;font-size:10.5px}
+.divider{padding-block:clamp(34px,5vw,64px) 0;color:#7FAF8C}
+.divider .sprig{width:min(260px,60%);height:34px}
+
+/* ---------- midterm ---------- */
+.mm-intro{margin-top:30px;font-size:clamp(1.05rem,1.8vw,1.2rem);max-width:70ch}
+.mm-place{display:flex;flex-wrap:wrap;align-items:center;gap:16px;margin-top:30px}
+.gallery{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:22px;margin-top:30px}
+.gallery figure{margin:0;position:relative}
+.gallery figure:first-child{grid-column:1/-1}
+.gallery button{appearance:none;border:0;padding:0;background:var(--card);display:block;width:100%;border-radius:24px;overflow:hidden;cursor:zoom-in;box-shadow:var(--shadow);position:relative;border:1px solid var(--line)}
+.gallery img{width:100%;height:auto;object-fit:cover;aspect-ratio:16/8;transition:transform 1.2s cubic-bezier(.2,.8,.2,1)}
+.gallery figure:not(:first-child) img{aspect-ratio:3/2}
+.gallery button:hover img{transform:scale(1.05)}
+.gallery figcaption{margin:12px 6px 0;font:italic 400 .95rem/1.3 var(--display);color:var(--muted)}
+.gallery figcaption b{font:700 11px var(--body);font-style:normal;letter-spacing:.14em;color:var(--ac-text);margin-right:8px}
+.pillars{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px;margin-top:34px}
+.pillar{background:color-mix(in srgb,var(--ac) 10%,var(--card));border:1px solid color-mix(in srgb,var(--ac) 30%,var(--line));border-radius:22px;padding:22px 20px;position:relative;transition:transform .3s cubic-bezier(.2,.8,.2,1)}
+.pillar:hover{transform:translateY(-6px)}
+.pillar svg{width:34px;height:34px;margin-bottom:12px}
+.pillar h4{margin:0 0 6px;font:700 1.15rem/1.2 var(--display);color:var(--ac-text)}
+.pillar p{margin:0;font-size:.95rem;line-height:1.5}
+.conn-title{margin:46px 0 0;font:700 11px/1 var(--body);letter-spacing:.16em;text-transform:uppercase;color:var(--ac-text)}
+
+/* ---------- closing ---------- */
+.closing{padding-block:clamp(60px,9vw,120px) clamp(30px,5vw,60px)}
+.close-card{position:relative;margin-top:34px;background:var(--blush);border:1px solid color-mix(in srgb,var(--wine) 22%,var(--line));border-radius:34px;padding:clamp(26px,5vw,60px);box-shadow:var(--shadow)}
+.close-card p{margin:0;max-width:62ch;font:400 clamp(1.08rem,1.9vw,1.3rem)/1.75 var(--display)}
+.close-card p::first-letter{font:700 3.6em/.8 var(--display);float:left;margin:.07em .1em 0 0;color:var(--wine)}
+.row5{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:clamp(10px,2vw,22px);margin-top:70px}
+.row5 .pola{width:100%;padding:8px 8px 4px;--tape:#BFE0D6}
+.row5 .pola img{aspect-ratio:4/5;height:auto}
+.row5 .pola figcaption{font-size:1.2rem;padding-top:6px}
+.row5 .pola:nth-child(1){transform:rotate(-5deg)}.row5 .pola:nth-child(2){transform:rotate(3deg) translateY(10px)}.row5 .pola:nth-child(3){transform:rotate(-2deg)}.row5 .pola:nth-child(4){transform:rotate(4deg) translateY(10px)}.row5 .pola:nth-child(5){transform:rotate(-4deg)}
+.snaptag{text-align:center;margin-top:-8px}
+.threads{margin-top:70px;background:var(--mint);border:1px solid color-mix(in srgb,#3F7A75 35%,var(--line));border-radius:30px;padding:clamp(26px,4vw,44px)}
+.threads h3{margin:0 0 18px;font:700 11px/1 var(--body);letter-spacing:.16em;text-transform:uppercase;color:#3F7A75}
+:root[data-theme="dark"] .threads h3{color:#9ED3CB}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]) .threads h3{color:#9ED3CB}}
+.threads ul{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px}
+.threads li{background:var(--card);border:1px solid var(--line);border-radius:20px;padding:22px;font:italic 500 clamp(1.25rem,2.6vw,1.7rem)/1.25 var(--display);color:var(--wine);transition:transform .3s cubic-bezier(.2,.8,.2,1)}
+.threads li:hover{transform:translateY(-6px) rotate(-1deg)}
+.threads li small{display:block;font:700 11px var(--body);font-style:normal;letter-spacing:.14em;color:var(--muted);margin-bottom:10px}
+.thanks{margin:70px 0 0;text-align:center}
+.thanks p{margin:14px 0 0;font:italic 400 clamp(1.2rem,2.6vw,1.7rem)/1.4 var(--display);color:var(--wine)}
+.thanks .stamp{margin-top:26px}
+footer{padding:26px 0 calc(34px + env(safe-area-inset-bottom,0px));text-align:center;font:600 11px/1.6 var(--body);letter-spacing:.14em;text-transform:uppercase;color:var(--muted)}
+footer button{appearance:none;background:none;border:0;cursor:pointer;color:var(--wine);font:inherit;letter-spacing:inherit;text-transform:inherit;text-decoration:underline;text-underline-offset:4px}
+
+/* ---------- lightbox ---------- */
+.lb{position:fixed;inset:0;z-index:90;display:grid;place-items:center;padding:calc(20px + env(safe-area-inset-top,0px)) 16px calc(20px + env(safe-area-inset-bottom,0px));background:rgba(20,12,24,.82);backdrop-filter:blur(8px);-webkit-backdrop-filter:blur(8px);opacity:0;visibility:hidden;transition:opacity .3s,visibility .3s}
+.lb.open{opacity:1;visibility:visible}
+.lb figure{margin:0;max-width:min(94vw,980px);text-align:center}
+.lb img{max-width:100%;max-height:76dvh;margin-inline:auto;border:10px solid #fff;border-radius:6px;box-shadow:0 30px 80px rgba(0,0,0,.5);transform:scale(.94);transition:transform .4s cubic-bezier(.2,.8,.2,1)}
+.lb.open img{transform:none}
+.lb figcaption{margin-top:14px;color:#fff;font:600 1.7rem/1.2 var(--hand)}
+.lb button{position:absolute;appearance:none;border:0;cursor:pointer;width:46px;height:46px;border-radius:50%;background:rgba(255,255,255,.16);color:#fff;font-size:24px;line-height:1;display:grid;place-items:center;transition:background .2s}
+.lb button:hover{background:rgba(255,255,255,.3)}
+.lb .x{top:calc(16px + env(safe-area-inset-top,0px));right:16px}
+.lb .pv{left:12px;top:50%}.lb .nx{right:12px;top:50%}
+
+/* ---------- responsive ---------- */
+@media (max-width:860px){
+  .hero-grid{grid-template-columns:minmax(0,1fr)}
+  .lens{order:-1;width:min(78%,340px)}
+  .glance-grid{grid-template-columns:minmax(0,1fr)}
+  .polas{grid-template-columns:repeat(2,minmax(0,1fr));gap:18px}
+  .stampwrap{display:none}
+  .pillars{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .row5{grid-template-columns:repeat(3,minmax(0,1fr))}
+  .row5 .pola:nth-child(n+4){margin-top:6px}
+  .where{display:none}
+  .brand{flex:1}
+}
+@media (max-width:640px){
+  .duo{grid-template-columns:minmax(0,1fr)}
+  .shots{grid-template-columns:minmax(0,1fr) minmax(0,1fr);margin-top:54px}
+  .shots .pola:nth-child(2){grid-column:1/-1;order:-1;transform:rotate(-1.5deg);width:86%;justify-self:center}
+  .shots .tag.gold{right:6px;bottom:-34px}
+  .threads ul{grid-template-columns:minmax(0,1fr)}
+  .drawer ol{grid-template-columns:minmax(0,1fr)}
+  .duo-hero{grid-template-columns:minmax(0,1fr)}
+  .gallery{grid-template-columns:minmax(0,1fr)}
+  .gallery figure:first-child img{aspect-ratio:3/2}
+  .row5{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .row5 .pola:nth-child(5){grid-column:1/-1;width:60%;justify-self:center}
+  .menu-btn span{display:none}.menu-btn{padding:0;width:38px;justify-content:center}
+  .lens .tag{font-size:10px;padding:9px 12px}
+}
+@media (prefers-reduced-motion:reduce){
+  html{scroll-behavior:auto}
+  *,*::before,*::after{animation:none!important;transition:none!important}
+  #petals{display:none}
+  .rv.pre{opacity:1;transform:none}
+}
+
+</style>
+
+<svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false"><defs>
+<symbol id="fl" viewBox="-50 -50 100 100"><g fill="currentColor" stroke="rgba(0,0,0,.12)" stroke-width="1"><ellipse cx="0" cy="-25" rx="17" ry="27" transform="rotate(0.0)" /><ellipse cx="0" cy="-25" rx="17" ry="27" transform="rotate(72.0)" /><ellipse cx="0" cy="-25" rx="17" ry="27" transform="rotate(144.0)" /><ellipse cx="0" cy="-25" rx="17" ry="27" transform="rotate(216.0)" /><ellipse cx="0" cy="-25" rx="17" ry="27" transform="rotate(288.0)" /></g><circle r="11" fill="#F4C95D"/><circle r="4.5" fill="#E2A73A"/></symbol>
+<symbol id="daisy" viewBox="-50 -50 100 100"><g fill="#fff" stroke="rgba(214,140,170,.55)" stroke-width="1"><ellipse cx="0" cy="-30" rx="7" ry="22" transform="rotate(0.0)" /><ellipse cx="0" cy="-30" rx="7" ry="22" transform="rotate(30.0)" /><ellipse cx="0" cy="-30" rx="7" ry="22" transform="rotate(60.0)" /><ellipse cx="0" cy="-30" rx="7" ry="22" transform="rotate(90.0)" /><ellipse cx="0" cy="-30" rx="7" ry="22" transform="rotate(120.0)" /><ellipse cx="0" cy="-30" rx="7" ry="22" transform="rotate(150.0)" /><ellipse cx="0" cy="-30" rx="7" ry="22" transform="rotate(180.0)" /><ellipse cx="0" cy="-30" rx="7" ry="22" transform="rotate(210.0)" /><ellipse cx="0" cy="-30" rx="7" ry="22" transform="rotate(240.0)" /><ellipse cx="0" cy="-30" rx="7" ry="22" transform="rotate(270.0)" /><ellipse cx="0" cy="-30" rx="7" ry="22" transform="rotate(300.0)" /><ellipse cx="0" cy="-30" rx="7" ry="22" transform="rotate(330.0)" /></g><circle r="11" fill="#F4C95D"/><circle r="4.5" fill="#E2A73A"/></symbol>
+<symbol id="leaf" viewBox="0 0 20 36"><path d="M10 36C-3 25-3 8 10 0c13 8 13 25 0 36z" fill="currentColor"/><path d="M10 33V7" stroke="rgba(255,255,255,.45)" stroke-width="1" fill="none"/></symbol>
+<symbol id="sprig" viewBox="0 0 260 34"><g fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M10 17c40-14 80 14 120 0s80-14 120 0"/></g><g fill="currentColor"><path d="M44 15c-2-12 8-14 12-14-1 8-4 14-12 14zM86 19c-6 10-14 11-18 10 2-8 8-12 18-10zM170 15c-2-12 8-14 12-14-1 8-4 14-12 14zM214 19c-6 10-14 11-18 10 2-8 8-12 18-10z" opacity=".85"/></g><use href="#fl" x="113" y="2" width="34" height="30" style="color:#F2A9C0"/></symbol>
+</defs></svg>
+<canvas id="petals" aria-hidden="true"></canvas>
+
+<header class="top">
+ <div class="wrap">
+  <a class="brand" href="#top"><svg class="" style="color:#E283A6;" aria-hidden="true"><use href="#fl"/></svg><span>GERE 210</span></a>
+  <div class="where" id="where"><b>START</b>Welcome to my journal</div>
+  <button class="iconbtn menu-btn" id="menu" type="button" aria-expanded="false" aria-controls="drawer"><svg viewBox="0 0 24 24"><path d="M4 7h16M4 12h16M4 17h10"/></svg><span>Chapters</span></button>
+  <button class="iconbtn" id="theme" type="button" aria-label="Switch to dark mode"><svg class="i-moon" viewBox="0 0 24 24"><path d="M20 14.5A8 8 0 0 1 9.5 4 8 8 0 1 0 20 14.5z"/></svg><svg class="i-sun" viewBox="0 0 24 24" style="display:none"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg></button>
+ </div>
+ <div class="progress"><i></i><em><svg class="" style="color:#E283A6;" aria-hidden="true"><use href="#fl"/></svg></em></div>
+</header>
+
+<div class="drawer" id="drawer" aria-hidden="true"><nav aria-label="Chapters"><h2>Twelve conversations</h2><ol><li style="--ac:#7B314B"><a href="#c1" data-to="c1"><span class="chip">01</span>Values, morals, ethics &amp; principles</a></li><li style="--ac:#A5506F"><a href="#c2" data-to="c2"><span class="chip">02</span>Justice, equality &amp; equity</a></li><li style="--ac:#3F7A75"><a href="#c3" data-to="c3"><span class="chip">03</span>Disability &amp; vulnerability</a></li><li style="--ac:#B0603F"><a href="#c4" data-to="c4"><span class="chip">04</span>Violence, abuse &amp; compassion</a></li><li style="--ac:#7358A0"><a href="#c5" data-to="c5"><span class="chip">05</span>Ethical &amp; spiritual discernment</a></li><li style="--ac:#946A1C"><a href="#c6" data-to="c6"><span class="chip">06</span>Conscience &amp; responsibility</a></li><li style="--ac:#8C4A6B"><a href="#c7" data-to="c7"><span class="chip">07</span>Sexual identity</a></li><li style="--ac:#3F6E8A"><a href="#c8" data-to="c8"><span class="chip">08</span>Abortion</a></li><li style="--ac:#9A6340"><a href="#c9" data-to="c9"><span class="chip">09</span>In vitro fertilization (IVF)</a></li><li style="--ac:#58765A"><a href="#c10" data-to="c10"><span class="chip">10</span>Euthanasia</a></li><li style="--ac:#82518A"><a href="#c11" data-to="c11"><span class="chip">11</span>Gen Z, Decoded</a></li><li style="--ac:#3A8C84"><a href="#c12" data-to="c12"><span class="chip">12</span>Matbakh Maryam documentary</a></li></ol></nav></div>
+
+<div class="vine l" aria-hidden="true"></div><div class="vine r" aria-hidden="true"></div>
+
+<main id="top">
+<section class="hero">
+ <span class="blob a"></span><span class="blob b"></span>
+ <div class="wrap">
+  <div class="hero-grid">
+   <div>
+    <span class="hello"><svg class="" style="color:#E283A6;" aria-hidden="true"><use href="#fl"/></svg>Welcome to my journal</span>
+    <h1><span>Through a</span><em>Different Lens.</em></h1>
+    <p class="lede">A semester of faith, ethics &amp; reflection</p>
+    <div class="meta"><img class="usek" src="img/usek.png" alt="USEK" width="120" height="89"><span>USEK</span><span class="dot">•</span><span>GERE 210</span><span class="dot">•</span><span>Fall 2026–2027</span></div>
+   </div>
+   <div class="lens" aria-hidden="true">
+    <svg class="ring" viewBox="0 0 400 400"><defs><path id="circ" d="M200 200m-182 0a182 182 0 1 1 364 0a182 182 0 1 1-364 0"/></defs><circle cx="200" cy="200" r="196" fill="none" stroke="var(--line)" stroke-width="2" stroke-dasharray="2 8"/><text><textPath href="#circ">Faith • Ethics • Reflection • Faith • Ethics • Reflection • Faith • Ethics • Reflection •</textPath></text></svg>
+    <div class="glass"><img src="img/open-camera.jpg" alt="" width="600" height="400"></div>
+    <svg class="bloom b1" style="color:#F2A9C0;" aria-hidden="true"><use href="#fl"/></svg><svg class="bloom b2" style="color:#CDBBEF;" aria-hidden="true"><use href="#fl"/></svg><svg class="bloom b3" style="color:#F7D69B;" aria-hidden="true"><use href="#fl"/></svg>
+    <span class="tag pink">Reflect</span><span class="tag teal">Question</span><span class="stamp">Vol. 01 • Fall 2026</span>
+   </div>
+  </div>
+  <div class="duo-hero">
+   <div class="big faith rv"><h2>FAITH</h2><p>what guides me</p><svg class="" style="color:#fff;" aria-hidden="true"><use href="#fl"/></svg></div>
+   <div class="big action rv"><h2>ACTION</h2><p>what I live out</p><svg class="" style="color:#fff;" aria-hidden="true"><use href="#daisy"/></svg></div>
+  </div>
+  <div class="signoff">
+   <div class="id"><div><small>My personal portfolio · Name</small><b>Christina Elias</b></div><div><small>Student ID</small><b>202500640</b></div></div>
+   <p>Values become real in the way we treat people.</p>
+   <a class="cue" href="#glance">Scroll to begin<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 5v14M6 13l6 6 6-6"/></svg></a>
+  </div>
+ </div>
+</section>
+
+<section class="glance" id="glance">
+ <div class="wrap">
+  <div class="rv"><div class="kicker">Start here</div><h2 class="sec">A semester at a glance</h2><p class="sec-sub">Twelve conversations, one course, and ideas worth carrying forward.</p></div>
+  <div class="glance-grid">
+   <ol class="toc rv"><li style="--ac:#7B314B"><a href="#c1"><span class="chip">01</span>Values, morals, ethics &amp; principles<em aria-hidden="true">→</em></a></li><li style="--ac:#A5506F"><a href="#c2"><span class="chip">02</span>Justice, equality &amp; equity<em aria-hidden="true">→</em></a></li><li style="--ac:#3F7A75"><a href="#c3"><span class="chip">03</span>Disability &amp; vulnerability<em aria-hidden="true">→</em></a></li><li style="--ac:#B0603F"><a href="#c4"><span class="chip">04</span>Violence, abuse &amp; compassion<em aria-hidden="true">→</em></a></li><li style="--ac:#7358A0"><a href="#c5"><span class="chip">05</span>Ethical &amp; spiritual discernment<em aria-hidden="true">→</em></a></li><li style="--ac:#946A1C"><a href="#c6"><span class="chip">06</span>Conscience &amp; responsibility<em aria-hidden="true">→</em></a></li><li style="--ac:#8C4A6B"><a href="#c7"><span class="chip">07</span>Sexual identity<em aria-hidden="true">→</em></a></li><li style="--ac:#3F6E8A"><a href="#c8"><span class="chip">08</span>Abortion<em aria-hidden="true">→</em></a></li><li style="--ac:#9A6340"><a href="#c9"><span class="chip">09</span>In vitro fertilization (IVF)<em aria-hidden="true">→</em></a></li><li style="--ac:#58765A"><a href="#c10"><span class="chip">10</span>Euthanasia<em aria-hidden="true">→</em></a></li><li style="--ac:#82518A"><a href="#c11"><span class="chip">11</span>Gen Z, Decoded<em aria-hidden="true">→</em></a></li><li style="--ac:#3A8C84"><a href="#c12"><span class="chip">12</span>Matbakh Maryam documentary<em aria-hidden="true">→</em></a></li></ol>
+   <div class="polas">
+    <figure class="pola rv t1"><span class="tape"></span><img src="img/open-camera.jpg" alt="A camera" loading="lazy" width="600" height="400"><figcaption>Through a different lens</figcaption></figure>
+    <figure class="pola rv t2" style="--tape:#BFE0D6"><span class="tape"></span><img src="img/open-person.jpg" alt="A person looking out at the sea" loading="lazy" width="448" height="304"><figcaption>Looking ahead</figcaption></figure>
+    <div class="stampwrap"><span class="stamp" style="--ac:#7B314B">12 conversations</span></div>
+   </div>
+  </div>
+  <div class="note rv"><h3>My opening note</h3><p>I came into this course expecting to learn about moral questions and the Catholic Church’s position on them. I did not expect to enjoy the discussions, activities and presentations as much as I did. I liked participating, listening to my classmates and hearing how other people approached the same questions. The topics were not always easy, but that made them meaningful. My moral views are generally close to the Church’s. At the same time, I learned that personal experiences can make certain questions more complicated. I can keep my convictions while listening and treating people with dignity. That balance is one of the most important things I am taking from GERE 210.</p></div>
+ </div>
+</section>
+
+<div class="divider" aria-hidden="true"><div class="wrap"><svg class="sprig"><use href="#sprig"/></svg></div></div>
+<section class="chapter" id="c1" data-ch data-num="01" data-title="Values, morals, ethics &amp; principles" data-ac="#7B314B" style="--ac:#7B314B" aria-labelledby="h1">
+ <div class="wrap">
+  <header class="ch-head rv">
+   <span class="ghost" aria-hidden="true">01</span>
+   <div class="eyebrow">01 / Course conversation <span class="stamp">No. 01 • Snapshots</span></div>
+   <h2 id="h1">Values, morals, ethics &amp; principles</h2>
+   <p class="ch-sub">What guides a choice when values conflict?</p>
+  </header>
+  <div class="card classroom rv"><span class="pill">In the classroom</span><p>In class, we explored the meaning of values, principles, morals and ethics. Values are what a person considers important, such as honesty, respect, family or faith. Principles are guiding standards for behaviour. Morals are personal beliefs about right and wrong, while ethics helps us think about how we should act, especially when values conflict. The exam-cheating dilemma made these ideas practical: a close friend asks us to stay silent after cheating.</p></div>
+  <div class="duo">
+   <div class="card persp rv"><span class="pill">A Catholic / course perspective</span><p>Christian ethics is rooted in the teachings of Jesus and emphasizes love of God and neighbour. The course also introduced natural law and the idea that every person is created in God’s image (Genesis 1:26–27). Reason can help us recognize moral goods, including truthfulness, fairness and respect.</p></div>
+   <div class="card opin rv"><span class="pill">My opinion</span><p>I believe values and principles help us live with love, truth and integrity. If a friend cheated, I wouldn’t say anything to the teacher, but I would try to help them out the next time we have a test. To me, loyalty means supporting someone so they can do better, without judging them.</p></div>
+  </div>
+  <div class="shots"><button type="button" class="pola rv" data-lb data-cap="Writing my own answer"><span class="tape"></span><img src="img/c1-a.jpg" alt="Writing my own answer" loading="lazy" width="488" height="320"><span class="sr">Open larger</span><figcaption>Writing my own answer</figcaption></button><button type="button" class="pola rv" data-lb data-cap="A question of values"><span class="tape"></span><img src="img/c1-b.jpg" alt="A question of values" loading="lazy" width="488" height="320"><span class="sr">Open larger</span><figcaption>A question of values</figcaption></button><button type="button" class="pola rv" data-lb data-cap="Thinking it through"><span class="tape"></span><img src="img/c1-c.jpg" alt="Thinking it through" loading="lazy" width="488" height="320"><span class="sr">Open larger</span><figcaption>Thinking it through</figcaption></button><span class="tag gold">Class notes</span></div>
+  <aside class="keep rv"><h3><svg  style="color:var(--ac);" aria-hidden="true"><use href="#daisy"/></svg>A thought I want to keep</h3><p>Real loyalty means helping someone do better, not covering for them. I can support my friend without judging them.</p><svg class="fl" style="color:#F2A9C0;" aria-hidden="true"><use href="#fl"/></svg></aside>
+  <p class="src">Key Concepts; Genesis 1:26–27</p>
+ </div>
+</section>
+<div class="divider" aria-hidden="true"><div class="wrap"><svg class="sprig"><use href="#sprig"/></svg></div></div>
+<section class="chapter" id="c2" data-ch data-num="02" data-title="Justice, equality &amp; equity" data-ac="#A5506F" style="--ac:#A5506F" aria-labelledby="h2">
+ <div class="wrap">
+  <header class="ch-head rv">
+   <span class="ghost" aria-hidden="true">02</span>
+   <div class="eyebrow">02 / Course conversation <span class="stamp">No. 02 • Keep this</span></div>
+   <h2 id="h2">Justice, equality &amp; equity</h2>
+   <p class="ch-sub">Fairness means looking at the real situation.</p>
+  </header>
+  <div class="card classroom rv"><span class="pill">In the classroom</span><p>Our class discussed justice, equality and equity, including the example of Muslim women wearing burkinis at pools mainly attended by Christians. The discussion raised questions about religious difference, access and whether a rule affects everyone in the same way. We also connected justice with social life and the common good.</p></div>
+  <div class="duo">
+   <div class="card persp rv"><span class="pill">A Catholic / course perspective</span><p>Equality emphasizes equal rights and opportunities. Equity recognizes that people may need different kinds of support to have a fair chance. Justice asks what people deserve and whether rules and institutions are fair. Catholic Social Teaching connects justice with love, mercy and the equal dignity of every human person.</p></div>
+   <div class="card opin rv"><span class="pill">My opinion</span><p>I believe everyone deserves equal dignity and respect. We should never judge one another for how we dress or what we believe, but at the same time we should respect each other’s boundaries and the standards of the places we go to. Respect has to go both ways.</p></div>
+  </div>
+  <div class="shots"><button type="button" class="pola rv" data-lb data-cap="Equality, equity &amp; justice"><span class="tape"></span><img src="img/c2-a.jpg" alt="Equality, equity &amp; justice" loading="lazy" width="488" height="320"><span class="sr">Open larger</span><figcaption>Equality, equity &amp; justice</figcaption></button><button type="button" class="pola rv" data-lb data-cap="Room for everyone"><span class="tape"></span><img src="img/c2-b.jpg" alt="Room for everyone" loading="lazy" width="488" height="320"><span class="sr">Open larger</span><figcaption>Room for everyone</figcaption></button><button type="button" class="pola rv" data-lb data-cap="The social dimension"><span class="tape"></span><img src="img/c2-c.jpg" alt="The social dimension" loading="lazy" width="488" height="320"><span class="sr">Open larger</span><figcaption>The social dimension</figcaption></button><span class="tag gold">Class notes</span></div>
+  <aside class="keep rv"><h3><svg  style="color:var(--ac);" aria-hidden="true"><use href="#daisy"/></svg>A thought I want to keep</h3><p>Fairness is not only about applying one rule; it is also about asking whether the rule treats people justly.</p><svg class="fl" style="color:#F2A9C0;" aria-hidden="true"><use href="#fl"/></svg></aside>
+  <p class="src">Justice and Equality; Catholic Social Teaching</p>
+ </div>
+</section>
+<div class="divider" aria-hidden="true"><div class="wrap"><svg class="sprig"><use href="#sprig"/></svg></div></div>
+<section class="chapter" id="c3" data-ch data-num="03" data-title="Disability &amp; vulnerability" data-ac="#3F7A75" style="--ac:#3F7A75" aria-labelledby="h3">
+ <div class="wrap">
+  <header class="ch-head rv">
+   <span class="ghost" aria-hidden="true">03</span>
+   <div class="eyebrow">03 / Course conversation <span class="stamp">No. 03 • Seen &amp; heard</span></div>
+   <h2 id="h3">Disability &amp; vulnerability</h2>
+   <p class="ch-sub">See the person before the limitation.</p>
+  </header>
+  <div class="card classroom rv"><span class="pill">In the classroom</span><p>One classroom activity that stayed with me involved an image of a young girl with Down syndrome painting and smiling. We wrote our reactions, which encouraged us to notice the person rather than immediately focus on a diagnosis. We also discussed medical and social dimensions of disability, vulnerability and exclusion.</p></div>
+  <div class="duo">
+   <div class="card persp rv"><span class="pill">A Catholic / course perspective</span><p>The medical perspective focuses on a person’s condition or impairment. The social perspective looks at barriers created by society, such as inaccessible spaces, discrimination and exclusion. Catholic teaching recognizes the dignity of every person. The story of the blind man in John 9:1–3 also challenges the idea that disability should automatically be treated as a punishment for sin.</p></div>
+   <div class="card opin rv"><span class="pill">My opinion</span><p>I think people with disabilities have so much to offer and should never be treated as lesser. They deserve the same opportunities, respect and love as anyone else. I believe society and the Church should create spaces where everyone can be included and contribute. Their differences do not make them less valuable; they are part of what makes each person unique.</p></div>
+  </div>
+  <div class="shots"><button type="button" class="pola rv" data-lb data-cap="Ability, creativity &amp; dignity"><span class="tape"></span><img src="img/c3-a.jpg" alt="Ability, creativity &amp; dignity" loading="lazy" width="488" height="320"><span class="sr">Open larger</span><figcaption>Ability, creativity &amp; dignity</figcaption></button><button type="button" class="pola rv" data-lb data-cap="The painting activity"><span class="tape"></span><img src="img/c3-b.jpg" alt="The painting activity" loading="lazy" width="488" height="320"><span class="sr">Open larger</span><figcaption>The painting activity</figcaption></button><button type="button" class="pola rv" data-lb data-cap="Access and inclusion"><span class="tape"></span><img src="img/c3-c.jpg" alt="Access and inclusion" loading="lazy" width="488" height="320"><span class="sr">Open larger</span><figcaption>Access and inclusion</figcaption></button><span class="tag gold">Class notes</span></div>
+  <aside class="keep rv"><h3><svg  style="color:var(--ac);" aria-hidden="true"><use href="#daisy"/></svg>A thought I want to keep</h3><p>Inclusion is more than pity. It means making real space for people to participate, contribute and belong.</p><svg class="fl" style="color:#F2A9C0;" aria-hidden="true"><use href="#fl"/></svg></aside>
+  <p class="src">Disability and Vulnerability; John 9:1–3; class activity</p>
+ </div>
+</section>
+<div class="divider" aria-hidden="true"><div class="wrap"><svg class="sprig"><use href="#sprig"/></svg></div></div>
+<section class="chapter" id="c4" data-ch data-num="04" data-title="Violence, abuse &amp; compassion" data-ac="#B0603F" style="--ac:#B0603F" aria-labelledby="h4">
+ <div class="wrap">
+  <header class="ch-head rv">
+   <span class="ghost" aria-hidden="true">04</span>
+   <div class="eyebrow">04 / Course conversation <span class="stamp">No. 04 • Snapshots</span></div>
+   <h2 id="h4">Violence, abuse &amp; compassion</h2>
+   <p class="ch-sub">Choosing care instead of looking away.</p>
+  </header>
+  <div class="card classroom rv"><span class="pill">In the classroom</span><p>In class, we discussed violence and abuse and considered how they affect people physically, emotionally and psychologically. We also reflected on stories that show non-violent responses: Jesus stopping the crowd from harming a woman accused of sin, and the story of Cain and Abel (Qabil and Habil). These examples invite us to think about the consequences of violence and the possibility of choosing another response.</p></div>
+  <div class="duo">
+   <div class="card persp rv"><span class="pill">A Catholic / course perspective</span><p>The Christian message calls people to love their neighbours and protect human dignity. Matthew 25:35–40 connects caring for people in need with serving Christ. Mark 2:1–12 shows friends bringing a man who could not walk to Jesus, while Luke 12:14 reminds us that Jesus did not come to settle every dispute as a judge. We also discussed helping the poor and the Islamic practice of sadaqah.</p></div>
+   <div class="card opin rv"><span class="pill">My opinion</span><p>I believe violence and abuse are wrong. God calls us to love and respect one another, and nobody deserves to be harmed. I think it is important to take abuse seriously, listen to people who are affected and seek help instead of ignoring what is happening. Compassion should be active: it should protect people and help them feel supported.</p></div>
+  </div>
+  <div class="shots"><button type="button" class="pola rv" data-lb data-cap="Responding without violence"><span class="tape"></span><img src="img/c4-a.jpg" alt="Responding without violence" loading="lazy" width="488" height="320"><span class="sr">Open larger</span><figcaption>Responding without violence</figcaption></button><button type="button" class="pola rv" data-lb data-cap="Choosing care"><span class="tape"></span><img src="img/c4-b.jpg" alt="Choosing care" loading="lazy" width="488" height="320"><span class="sr">Open larger</span><figcaption>Choosing care</figcaption></button><button type="button" class="pola rv" data-lb data-cap="Care should not hurt"><span class="tape"></span><img src="img/c4-c.jpg" alt="Care should not hurt" loading="lazy" width="488" height="320"><span class="sr">Open larger</span><figcaption>Care should not hurt</figcaption></button><span class="tag gold">Class notes</span></div>
+  <aside class="keep rv"><h3><svg  style="color:var(--ac);" aria-hidden="true"><use href="#daisy"/></svg>A thought I want to keep</h3><p>Love is not passive. When someone’s safety or dignity is at risk, caring means taking the situation seriously.</p><svg class="fl" style="color:#F2A9C0;" aria-hidden="true"><use href="#fl"/></svg></aside>
+  <p class="src">Violence and Abuse; Matthew 25:35–40; Mark 2:1–12; Luke 12:14</p>
+ </div>
+</section>
+<div class="divider" aria-hidden="true"><div class="wrap"><svg class="sprig"><use href="#sprig"/></svg></div></div>
+<section class="chapter" id="c5" data-ch data-num="05" data-title="Ethical &amp; spiritual discernment" data-ac="#7358A0" style="--ac:#7358A0" aria-labelledby="h5">
+ <div class="wrap">
+  <header class="ch-head rv">
+   <span class="ghost" aria-hidden="true">05</span>
+   <div class="eyebrow">05 / Course conversation <span class="stamp">No. 05 • Pause</span></div>
+   <h2 id="h5">Ethical &amp; spiritual discernment</h2>
+   <p class="ch-sub">Pause, reflect, and choose with intention.</p>
+  </header>
+  <div class="card classroom rv"><span class="pill">In the classroom</span><p>Our class explored discernment as a way of thinking carefully when we face different paths. The professor discussed how intentions matter and how Christians can ask Jesus and the Holy Spirit for guidance. The notes also connected discernment with contemporary ethical questions, where personal experience, social realities and religious beliefs may all influence how people respond.</p></div>
+  <div class="duo">
+   <div class="card persp rv"><span class="pill">A Catholic / course perspective</span><p>Christian discernment involves trying to recognize what leads toward good and what leads away from it. Catholic moral teaching considers the action itself, the intention and the circumstances. A good intention does not automatically make every action right. Prayer, reflection and reason can work together when making a difficult decision.</p></div>
+   <div class="card opin rv"><span class="pill">My opinion</span><p>I believe difficult choices deserve more than an immediate reaction. I want to think about what I am choosing, why I am choosing it and how it may affect other people. My faith is an important guide, but I also need to be honest with myself and responsible for the consequences of my decisions.</p></div>
+  </div>
+  <div class="shots"><button type="button" class="pola rv" data-lb data-cap="Weighing both sides"><span class="tape"></span><img src="img/c5-a.jpg" alt="Weighing both sides" loading="lazy" width="488" height="320"><span class="sr">Open larger</span><figcaption>Weighing both sides</figcaption></button><button type="button" class="pola rv" data-lb data-cap="A moment to pause"><span class="tape"></span><img src="img/c5-b.jpg" alt="A moment to pause" loading="lazy" width="488" height="320"><span class="sr">Open larger</span><figcaption>A moment to pause</figcaption></button><button type="button" class="pola rv" data-lb data-cap="Asking for guidance"><span class="tape"></span><img src="img/c5-c.jpg" alt="Asking for guidance" loading="lazy" width="488" height="320"><span class="sr">Open larger</span><figcaption>Asking for guidance</figcaption></button><span class="tag gold">Class notes</span></div>
+  <aside class="keep rv"><h3><svg  style="color:var(--ac);" aria-hidden="true"><use href="#daisy"/></svg>A thought I want to keep</h3><p>Discernment reminds me that I can slow down, seek guidance and take responsibility instead of simply following my first reaction.</p><svg class="fl" style="color:#F2A9C0;" aria-hidden="true"><use href="#fl"/></svg></aside>
+  <p class="src">Ethical Discernment; Spiritual Discernment slides</p>
+ </div>
+</section>
+<div class="divider" aria-hidden="true"><div class="wrap"><svg class="sprig"><use href="#sprig"/></svg></div></div>
+<section class="chapter" id="c6" data-ch data-num="06" data-title="Conscience &amp; responsibility" data-ac="#946A1C" style="--ac:#946A1C" aria-labelledby="h6">
+ <div class="wrap">
+  <header class="ch-head rv">
+   <span class="ghost" aria-hidden="true">06</span>
+   <div class="eyebrow">06 / Course conversation <span class="stamp">No. 06 • Keep this</span></div>
+   <h2 id="h6">Conscience &amp; responsibility</h2>
+   <p class="ch-sub">Freedom comes with responsibility.</p>
+  </header>
+  <div class="card classroom rv"><span class="pill">In the classroom</span><p>Our class discussed conscience, responsibility and freedom. Conscience was described as an inner sense that helps us recognize right and wrong. Responsibility means accepting our choices and their consequences. Freedom is not only the ability to do what we want; it also involves choosing how to act and recognizing the effect our actions have on others. I did the group presentation “Consciousness” with Thea Barakat, Kevin Bou Chaaya and Ziad Haikal. It showed the Church’s opinion on conscience.</p></div>
+  <div class="duo">
+   <div class="card persp rv"><span class="pill">A Catholic / course perspective</span><p>The Catechism describes conscience as the inner place where a person discovers a call to love and do what is good. Christian responsibility is connected to freedom, love, service, honesty and admitting mistakes. Forming our conscience requires reflection and a willingness to learn.</p></div>
+   <div class="card opin rv"><span class="pill">My opinion</span><p>To me, conscience is how God gently speaks to our hearts and pulls us toward love, honesty and compassion. Responsibility means showing up for our choices and living with integrity, not blaming others when something goes wrong. Freedom, for me, is being able to choose kindness, truth and faith rather than following every impulse.</p></div>
+  </div>
+  <div class="shots"><button type="button" class="pola rv" data-lb data-cap="Choosing my path"><span class="tape"></span><img src="img/c6-a.jpg" alt="Choosing my path" loading="lazy" width="488" height="320"><span class="sr">Open larger</span><figcaption>Choosing my path</figcaption></button><button type="button" class="pola rv" data-lb data-cap="Listening to conscience"><span class="tape"></span><img src="img/c6-b.jpg" alt="Listening to conscience" loading="lazy" width="488" height="320"><span class="sr">Open larger</span><figcaption>Listening to conscience</figcaption></button><button type="button" class="pola rv" data-lb data-cap="Forming my conscience"><span class="tape"></span><img src="img/c6-c.jpg" alt="Forming my conscience" loading="lazy" width="488" height="320"><span class="sr">Open larger</span><figcaption>Forming my conscience</figcaption></button><span class="tag gold">Class notes</span></div>
+  <aside class="keep rv"><h3><svg  style="color:var(--ac);" aria-hidden="true"><use href="#daisy"/></svg>A thought I want to keep</h3><p>Real freedom is not escaping responsibility; it is having the strength to choose what is good.</p><svg class="fl" style="color:#F2A9C0;" aria-hidden="true"><use href="#fl"/></svg></aside>
+  <p class="src">Conscience and Responsibility; group presentation “Consciousness”</p>
+ </div>
+</section>
+<div class="divider" aria-hidden="true"><div class="wrap"><svg class="sprig"><use href="#sprig"/></svg></div></div>
+<section class="chapter" id="c7" data-ch data-num="07" data-title="Sexual identity" data-ac="#8C4A6B" style="--ac:#8C4A6B" aria-labelledby="h7">
+ <div class="wrap">
+  <header class="ch-head rv">
+   <span class="ghost" aria-hidden="true">07</span>
+   <div class="eyebrow">07 / Course conversation <span class="stamp">No. 07 • With respect</span></div>
+   <h2 id="h7">Sexual identity</h2>
+   <p class="ch-sub">Holding convictions without losing respect.</p>
+  </header>
+  <div class="card classroom rv"><span class="pill">In the classroom</span><p>During our class discussion about LGBTQ+ people, classmates expressed different perspectives. Some emphasized acceptance, while others referred to the biblical account of Adam and Eve and the Church’s understanding of marriage. The discussion showed that people can approach the same subject with different experiences and convictions.</p></div>
+  <div class="duo">
+   <div class="card persp rv"><span class="pill">A Catholic / course perspective</span><p>The Catholic Church teaches that marriage is the union of a man and a woman. It also calls for people with same-sex attraction to be treated with respect, compassion and sensitivity, without unjust discrimination. These teachings should be represented accurately and discussed without reducing a person to one part of their identity.</p></div>
+   <div class="card opin rv"><span class="pill">My opinion</span><p>My opinion is generally aligned with the Catholic Church. I do not personally agree with every aspect of LGBTQ+ relationships from a religious point of view, but I also do not think people should be mistreated or judged as if they have no dignity. People can make their own choices, and I believe respect matters even when I do not share someone’s view.</p></div>
+  </div>
+  <div class="shots"><button type="button" class="pola rv" data-lb data-cap="Every person is unique"><span class="tape"></span><img src="img/c7-a.jpg" alt="Every person is unique" loading="lazy" width="488" height="320"><span class="sr">Open larger</span><figcaption>Every person is unique</figcaption></button><button type="button" class="pola rv" data-lb data-cap="Gentle respect"><span class="tape"></span><img src="img/c7-b.jpg" alt="Gentle respect" loading="lazy" width="488" height="320"><span class="sr">Open larger</span><figcaption>Gentle respect</figcaption></button><button type="button" class="pola rv" data-lb data-cap="Many perspectives"><span class="tape"></span><img src="img/c7-c.jpg" alt="Many perspectives" loading="lazy" width="488" height="320"><span class="sr">Open larger</span><figcaption>Many perspectives</figcaption></button><span class="tag gold">Class notes</span></div>
+  <aside class="keep rv"><h3><svg  style="color:var(--ac);" aria-hidden="true"><use href="#daisy"/></svg>A thought I want to keep</h3><p>I can stay honest about my beliefs while remembering that respect and human dignity apply to everyone.</p><svg class="fl" style="color:#F2A9C0;" aria-hidden="true"><use href="#fl"/></svg></aside>
+  <p class="src">Sexual Identity</p>
+ </div>
+</section>
+<div class="divider" aria-hidden="true"><div class="wrap"><svg class="sprig"><use href="#sprig"/></svg></div></div>
+<section class="chapter" id="c8" data-ch data-num="08" data-title="Abortion" data-ac="#3F6E8A" style="--ac:#3F6E8A" aria-labelledby="h8">
+ <div class="wrap">
+  <header class="ch-head rv">
+   <span class="ghost" aria-hidden="true">08</span>
+   <div class="eyebrow">08 / Course conversation <span class="stamp">No. 08 • Snapshots</span></div>
+   <h2 id="h8">Abortion</h2>
+   <p class="ch-sub">Life, difficult situations &amp; compassion.</p>
+  </header>
+  <div class="card classroom rv"><span class="pill">In the classroom</span><p>In class, we discussed abortion through difficult situations, including pregnancy after rape, danger to the mother and bodily autonomy. We also watched material about abortion at different stages and heard from a former abortion provider who explained a change in his position. The discussion showed that the subject involves real people and painful circumstances.</p></div>
+  <div class="duo">
+   <div class="card persp rv"><span class="pill">A Catholic / course perspective</span><p>The Catholic Church teaches that human life must be respected from conception and opposes direct intentional abortion. It also teaches that a pregnant woman deserves care and support. The moral analysis distinguishes intentionally ending an unborn life from necessary medical treatment for a serious condition when the child’s death is not intended.</p></div>
+   <div class="card opin rv"><span class="pill">My opinion</span><p>I am generally against abortion because I believe life is a gift from God. However, I think a situation where the mother’s life must be saved is extremely serious and needs to be considered carefully. Other than that, I do not believe abortion should be treated as the go-to option. I think we should consider God’s will and offer support to people facing difficult pregnancies.</p></div>
+  </div>
+  <div class="shots"><button type="button" class="pola rv" data-lb data-cap="The gift of life"><span class="tape"></span><img src="img/c8-a.jpg" alt="The gift of life" loading="lazy" width="488" height="320"><span class="sr">Open larger</span><figcaption>The gift of life</figcaption></button><button type="button" class="pola rv" data-lb data-cap="A difficult moral question"><span class="tape"></span><img src="img/c8-b.jpg" alt="A difficult moral question" loading="lazy" width="488" height="320"><span class="sr">Open larger</span><figcaption>A difficult moral question</figcaption></button><button type="button" class="pola rv" data-lb data-cap="Offering support"><span class="tape"></span><img src="img/c8-c.jpg" alt="Offering support" loading="lazy" width="488" height="320"><span class="sr">Open larger</span><figcaption>Offering support</figcaption></button><span class="tag gold">Class notes</span></div>
+  <aside class="keep rv"><h3><svg  style="color:var(--ac);" aria-hidden="true"><use href="#daisy"/></svg>A thought I want to keep</h3><p>My belief in protecting life should also lead me to compassion for people facing frightening or painful circumstances.</p><svg class="fl" style="color:#F2A9C0;" aria-hidden="true"><use href="#fl"/></svg></aside>
+  <p class="src">Abortion</p>
+ </div>
+</section>
+<div class="divider" aria-hidden="true"><div class="wrap"><svg class="sprig"><use href="#sprig"/></svg></div></div>
+<section class="chapter" id="c9" data-ch data-num="09" data-title="In vitro fertilization (IVF)" data-ac="#9A6340" style="--ac:#9A6340" aria-labelledby="h9">
+ <div class="wrap">
+  <header class="ch-head rv">
+   <span class="ghost" aria-hidden="true">09</span>
+   <div class="eyebrow">09 / Course conversation <span class="stamp">No. 09 • Hope</span></div>
+   <h2 id="h9">In vitro fertilization (IVF)</h2>
+   <p class="ch-sub">When hope meets ethical questions.</p>
+  </header>
+  <div class="card classroom rv"><span class="pill">In the classroom</span><p>In class, we discussed IVF, surrogacy and sperm donation. IVF involves fertilization outside the body, after which an embryo may be transferred to the uterus. Our professor explained the Church’s position but did not take a side, which I found very nice. It showed that she does not blindly follow the Church and that she knows how to treat people’s feelings with respect.</p></div>
+  <div class="duo">
+   <div class="card persp rv"><span class="pill">A Catholic / course perspective</span><p>The Catholic Church generally opposes IVF, surrogacy and sperm donation because these practices separate conception from the marital act and raise concerns about the dignity and treatment of embryos. The Church also recognizes the deep desire of couples to have children and affirms the dignity of every child.</p></div>
+   <div class="card opin rv"><span class="pill">My opinion</span><p>I am generally not in favor of IVF, surrogacy or sperm donation because I believe life should begin naturally, as part of God’s plan between a husband and wife. But I can understand why some people turn to these options, especially in very difficult situations. I find this topic less simple because of the people and experiences involved. I think moral limits and the treatment of embryos matter.</p></div>
+  </div>
+  <div class="shots"><button type="button" class="pola rv" data-lb data-cap="Longing to be a parent"><span class="tape"></span><img src="img/c9-a.jpg" alt="Longing to be a parent" loading="lazy" width="488" height="320"><span class="sr">Open larger</span><figcaption>Longing to be a parent</figcaption></button><button type="button" class="pola rv" data-lb data-cap="Every child has dignity"><span class="tape"></span><img src="img/c9-b.jpg" alt="Every child has dignity" loading="lazy" width="488" height="320"><span class="sr">Open larger</span><figcaption>Every child has dignity</figcaption></button><button type="button" class="pola rv" data-lb data-cap="Hope"><span class="tape"></span><img src="img/c9-c.jpg" alt="Hope" loading="lazy" width="488" height="320"><span class="sr">Open larger</span><figcaption>Hope</figcaption></button><span class="tag gold">Class notes</span></div>
+  <aside class="keep rv"><h3><svg  style="color:var(--ac);" aria-hidden="true"><use href="#daisy"/></svg>A thought I want to keep</h3><p>I can recognize someone’s longing to become a parent without pretending that every method raises no moral questions.</p><svg class="fl" style="color:#F2A9C0;" aria-hidden="true"><use href="#fl"/></svg></aside>
+  <p class="src">Abortion–IVF</p>
+ </div>
+</section>
+<div class="divider" aria-hidden="true"><div class="wrap"><svg class="sprig"><use href="#sprig"/></svg></div></div>
+<section class="chapter" id="c10" data-ch data-num="10" data-title="Euthanasia" data-ac="#58765A" style="--ac:#58765A" aria-labelledby="h10">
+ <div class="wrap">
+  <header class="ch-head rv">
+   <span class="ghost" aria-hidden="true">10</span>
+   <div class="eyebrow">10 / Course conversation <span class="stamp">No. 10 • With care</span></div>
+   <h2 id="h10">Euthanasia</h2>
+   <p class="ch-sub">Care and dignity at the end of life.</p>
+  </header>
+  <div class="card classroom rv"><span class="pill">In the classroom</span><p>Our class watched the documentary “On His Own Terms” (2018), about David Goodall, an elderly scientist who was not terminally ill and wanted to end his life. The documentary raised questions about autonomy, independence, suffering and quality of life. It encouraged us to think about how society understands dignity, especially when someone is old or unwell.</p></div>
+  <div class="duo">
+   <div class="card persp rv"><span class="pill">A Catholic / course perspective</span><p>The Catholic Church rejects euthanasia and assisted suicide when the intention is to cause death. It distinguishes this from refusing disproportionate or excessively burdensome treatment and supports care that relieves suffering without intending death. Compassion includes accompanying people and offering appropriate care.</p></div>
+   <div class="card opin rv"><span class="pill">My opinion</span><p>I am against euthanasia because I believe life is sacred and only God should decide when it ends. Even when someone is suffering, I think there are more compassionate ways to care for that person than ending their life. I believe people need support, attention and dignity, especially when they are vulnerable.</p></div>
+  </div>
+  <div class="shots"><button type="button" class="pola rv" data-lb data-cap="Dignity in old age"><span class="tape"></span><img src="img/c10-a.jpg" alt="Dignity in old age" loading="lazy" width="488" height="320"><span class="sr">Open larger</span><figcaption>Dignity in old age</figcaption></button><button type="button" class="pola rv" data-lb data-cap="Care and accompaniment"><span class="tape"></span><img src="img/c10-b.jpg" alt="Care and accompaniment" loading="lazy" width="488" height="320"><span class="sr">Open larger</span><figcaption>Care and accompaniment</figcaption></button><button type="button" class="pola rv" data-lb data-cap="A quiet presence"><span class="tape"></span><img src="img/c10-c.jpg" alt="A quiet presence" loading="lazy" width="488" height="320"><span class="sr">Open larger</span><figcaption>A quiet presence</figcaption></button><span class="tag gold">Class notes</span></div>
+  <aside class="keep rv"><h3><svg  style="color:var(--ac);" aria-hidden="true"><use href="#daisy"/></svg>A thought I want to keep</h3><p>Compassion should mean staying beside someone, relieving suffering and protecting their dignity.</p><svg class="fl" style="color:#F2A9C0;" aria-hidden="true"><use href="#fl"/></svg></aside>
+  <p class="src">Euthanasia; ABC Foreign Correspondent, “On His Own Terms” (2018)</p>
+ </div>
+</section>
+<div class="divider" aria-hidden="true"><div class="wrap"><svg class="sprig"><use href="#sprig"/></svg></div></div>
+<section class="chapter" id="c11" data-ch data-num="11" data-title="Gen Z, Decoded" data-ac="#82518A" style="--ac:#82518A" aria-labelledby="h11">
+ <div class="wrap">
+  <header class="ch-head rv">
+   <span class="ghost" aria-hidden="true">11</span>
+   <div class="eyebrow">11 / Course conversation <span class="stamp">No. 11 • Decoded</span></div>
+   <h2 id="h11">Gen Z, Decoded</h2>
+   <p class="ch-sub">Communication across generations.</p>
+  </header>
+  <div class="card classroom rv"><span class="pill">In the classroom</span><p>For our presentation, Kevin Bou Chaaya and I explored why generations sometimes misunderstand one another. We looked at how questioning a rule can be interpreted as disrespect, how humour can express care or hide discomfort, and how a short message such as “Okay” can be understood in different ways. Our anonymous quiz was designed to open a conversation rather than label people. I loved that the doctor wanted to know more about us.</p></div>
+  <div class="duo">
+   <div class="card persp rv"><span class="pill">A Catholic / course perspective</span><p>We discussed Gen Z as a broad generation, commonly described as people born from 1997 to 2012, while recognizing that generational boundaries are not exact. We also considered stress, growing up in Lebanon and how communication styles can differ between generations. Listening to another perspective does not require giving up one’s own convictions.</p></div>
+   <div class="card opin rv"><span class="pill">My opinion</span><p>I learned that understanding has to go both ways. A question may come from curiosity rather than disrespect, and humour or short messages can easily be misunderstood. I want to explain my intentions, listen before judging and show respect to older generations without feeling that respectful communication means I can never speak up.</p></div>
+  </div>
+  <div class="shots"><button type="button" class="pola rv" data-lb data-cap="Talking it out"><span class="tape"></span><img src="img/c11-a.jpg" alt="Talking it out" loading="lazy" width="488" height="320"><span class="sr">Open larger</span><figcaption>Talking it out</figcaption></button><button type="button" class="pola rv" data-lb data-cap="Communication today"><span class="tape"></span><img src="img/c11-b.jpg" alt="Communication today" loading="lazy" width="488" height="320"><span class="sr">Open larger</span><figcaption>Communication today</figcaption></button><button type="button" class="pola rv" data-lb data-cap="Humour that cares"><span class="tape"></span><img src="img/c11-c.jpg" alt="Humour that cares" loading="lazy" width="488" height="320"><span class="sr">Open larger</span><figcaption>Humour that cares</figcaption></button><span class="tag gold">Class notes</span></div>
+  <aside class="keep rv"><h3><svg  style="color:var(--ac);" aria-hidden="true"><use href="#daisy"/></svg>A thought I want to keep</h3><p>Respectful communication is not about never disagreeing; it is about giving each other the chance to understand.</p><svg class="fl" style="color:#F2A9C0;" aria-hidden="true"><use href="#fl"/></svg></aside>
+  <p class="src">Class presentation – “Gen Z, Decoded”; presentation notes previously shared</p>
+ </div>
+</section>
+
+<div class="divider" aria-hidden="true"><div class="wrap"><svg class="sprig"><use href="#sprig"/></svg></div></div>
+<section class="chapter" id="c12" data-ch data-num="12" data-title="Matbakh Maryam" data-ac="#3A8C84" style="--ac:#3A8C84" aria-labelledby="h12">
+ <div class="wrap">
+  <header class="ch-head rv">
+   <span class="ghost" aria-hidden="true">12</span>
+   <div class="eyebrow">12 / Course conversation <span class="stamp">Midterm documentary</span></div>
+   <h2 id="h12">Matbakh Maryam</h2>
+   <p class="ch-sub">A documentary about food, dignity &amp; solidarity.</p>
+  </header>
+  <div class="mm-place rv"><span class="pill">Our midterm story / Beirut, Lebanon</span></div>
+  <p class="mm-intro rv">For our midterm, we chose to document Matbakh Maryam and the work taking place in its community kitchen. The photographs below are from the material I shared: the dining space, the owners being interviewed in the kitchen, and the prepared meal trays. I wanted this part of the portfolio to show the real place and the people behind the work.</p>
+  <div class="gallery">
+   <figure class="rv"><button type="button" data-lb data-cap="01 / The dining area"><img src="img/mm-1.jpg" alt="The dining area" loading="lazy" width="1000" height="563"><span class="sr">Open larger</span></button><figcaption><b>01</b>The dining area</figcaption></figure>
+   <figure class="rv"><button type="button" data-lb data-cap="02 / Interviewing the owners"><img src="img/mm-2.jpg" alt="Interviewing the owners in the kitchen" loading="lazy" width="1000" height="532"><span class="sr">Open larger</span></button><figcaption><b>02</b>Interviewing the owners</figcaption></figure>
+   <figure class="rv"><button type="button" data-lb data-cap="03 / Prepared meal trays"><img src="img/mm-3.jpg" alt="Prepared meal trays" loading="lazy" width="1000" height="527"><span class="sr">Open larger</span></button><figcaption><b>03</b>Prepared meal trays</figcaption></figure>
+  </div>
+  <h3 class="conn-title rv">The course connection</h3>
+  <div class="pillars"><div class="pillar rv"><svg class="" style="color:#F2A9C0;" aria-hidden="true"><use href="#fl"/></svg><h4>Human dignity</h4><p>People are more than their financial circumstances.</p></div><div class="pillar rv"><svg class="" style="color:#CDBBEF;" aria-hidden="true"><use href="#fl"/></svg><h4>Solidarity</h4><p>Care becomes action when people work together.</p></div><div class="pillar rv"><svg class="" style="color:#F7D69B;" aria-hidden="true"><use href="#fl"/></svg><h4>Preferential option for the poor</h4><p>People facing hardship deserve attention.</p></div><div class="pillar rv"><svg class="" style="color:#B9E0D4;" aria-hidden="true"><use href="#fl"/></svg><h4>Common good</h4><p>Communities are stronger when basic needs are addressed.</p></div></div>
+  <p class="src" style="margin-top:22px">Field notes</p>
+ </div>
+</section>
+
+<div class="divider" aria-hidden="true"><div class="wrap"><svg class="sprig"><use href="#sprig"/></svg></div></div>
+<section class="closing" id="closing" style="--ac:#7B314B" data-ch data-num="END" data-title="What I’m taking with me" data-ac="#7B314B">
+ <div class="wrap">
+  <div class="rv"><div class="kicker">A closing reflection</div><h2 class="sec">What I’m taking with me</h2></div>
+  <div class="close-card rv"><p>Looking back, I am genuinely grateful for this course. I enjoyed participating in class, sharing ideas, listening to my classmates and working on our presentations. What made the semester memorable was the way the topics connected to real life: moral questions are rarely just theoretical, and there are real people and real consequences behind them. My faith continues to shape my moral views, and this course strengthened my belief that Christian values should lead me toward responsibility, compassion and respect. Most of all, the doctor was very nice to us and I really enjoyed every session. I am going to miss them, because they were light, and she was never one of those strict doctors who do not let us express our feelings. It felt like a safe space. Learning about morality is not only about deciding what is right or wrong; it is also about becoming the kind of person who tries to do what is right with love.</p></div>
+  <div class="row5"><button type="button" class="pola rv" data-lb data-cap="Dignity for all"><span class="tape"></span><img src="img/close-1.jpg" alt="Dignity for all" loading="lazy" width="336" height="248"><span class="sr">Open larger</span><figcaption>Dignity for all</figcaption></button><button type="button" class="pola rv" data-lb data-cap="Still curious"><span class="tape"></span><img src="img/close-2.jpg" alt="Still curious" loading="lazy" width="336" height="248"><span class="sr">Open larger</span><figcaption>Still curious</figcaption></button><button type="button" class="pola rv" data-lb data-cap="Handle with care"><span class="tape"></span><img src="img/close-3.jpg" alt="Handle with care" loading="lazy" width="336" height="248"><span class="sr">Open larger</span><figcaption>Handle with care</figcaption></button><button type="button" class="pola rv" data-lb data-cap="Joy in faith"><span class="tape"></span><img src="img/close-4.jpg" alt="Joy in faith" loading="lazy" width="336" height="248"><span class="sr">Open larger</span><figcaption>Joy in faith</figcaption></button><button type="button" class="pola rv" data-lb data-cap="Light on the path"><span class="tape"></span><img src="img/close-5.jpg" alt="Light on the path" loading="lazy" width="336" height="248"><span class="sr">Open larger</span><figcaption>Light on the path</figcaption></button></div>
+  <p class="snaptag"><span class="tag pink">Semester snapshots</span></p>
+  <div class="threads rv"><h3>The three threads I want to keep</h3><ul><li class="rv"><small>01</small>How I choose</li><li class="rv"><small>02</small>How I treat others</li><li class="rv"><small>03</small>How I turn what we discuss into something practical</li></ul></div>
+  <div class="thanks rv"><svg class="" style="color:#F2A9C0;width:44px;height:44px;" aria-hidden="true"><use href="#fl"/></svg><p>Thank you for a semester of questions, conversations and learning.</p><span class="stamp" style="--ac:#7B314B">The end • for now</span></div>
+ </div>
+</section>
+</main>
+
+<footer><div class="wrap">Faith • Ethics • Reflection · GERE 210 · USEK<br><button type="button" id="totop">Back to the beginning</button></div></footer>
+
+<div class="lb" id="lb" role="dialog" aria-modal="true" aria-label="Photo viewer" aria-hidden="true">
+ <button class="x" type="button" aria-label="Close">×</button><button class="pv" type="button" aria-label="Previous photo">‹</button><button class="nx" type="button" aria-label="Next photo">›</button>
+ <figure><img alt="" src=""><figcaption></figcaption></figure>
+</div>
+<script>
+(function(){
+  'use strict';
+  var root=document.documentElement;
+  var reduce=window.matchMedia&&matchMedia('(prefers-reduced-motion: reduce)').matches;
+  var $=function(s,c){return (c||document).querySelector(s)};
+  var $$=function(s,c){return Array.prototype.slice.call((c||document).querySelectorAll(s))};
+
+  /* ---------- theme ---------- */
+  var tbtn=$('#theme');
+  function isDark(){
+    var t=root.getAttribute('data-theme');
+    if(t) return t==='dark';
+    return window.matchMedia&&matchMedia('(prefers-color-scheme: dark)').matches;
+  }
+  function paintTheme(){
+    var d=isDark();
+    $('.i-sun',tbtn).style.display=d?'block':'none';
+    $('.i-moon',tbtn).style.display=d?'none':'block';
+    tbtn.setAttribute('aria-label',d?'Switch to light mode':'Switch to dark mode');
+  }
+  try{var saved=localStorage.getItem('gere210-theme'); if(saved) root.setAttribute('data-theme',saved);}catch(e){}
+  tbtn.addEventListener('click',function(){
+    var next=isDark()?'light':'dark';
+    root.setAttribute('data-theme',next);
+    try{localStorage.setItem('gere210-theme',next)}catch(e){}
+    paintTheme();
+  });
+  paintTheme();
+
+  /* ---------- drawer ---------- */
+  var drawer=$('#drawer'), mbtn=$('#menu');
+  function setDrawer(o){
+    drawer.classList.toggle('open',o);
+    mbtn.setAttribute('aria-expanded',o?'true':'false');
+    drawer.setAttribute('aria-hidden',o?'false':'true');
+    if(o){var f=$('a',drawer); if(f) setTimeout(function(){f.focus()},60);}
+  }
+  mbtn.addEventListener('click',function(){setDrawer(!drawer.classList.contains('open'))});
+  drawer.addEventListener('click',function(e){if(e.target===drawer||e.target.closest('a')) setDrawer(false)});
+
+  /* ---------- lightbox ---------- */
+  var lb=$('#lb'), lbImg=$('img',lb), lbCap=$('figcaption',lb);
+  var shots=$$('[data-lb]'), cur=-1;
+  function openLb(i){
+    cur=(i+shots.length)%shots.length;
+    var b=shots[cur], im=$('img',b);
+    lbImg.src=im.currentSrc||im.src; lbImg.alt=im.alt;
+    lbCap.textContent=b.getAttribute('data-cap')||'';
+    lb.classList.add('open'); lb.setAttribute('aria-hidden','false');
+    $('.x',lb).focus();
+  }
+  function closeLb(){lb.classList.remove('open'); lb.setAttribute('aria-hidden','true'); if(cur>-1&&shots[cur]) shots[cur].focus(); cur=-1}
+  shots.forEach(function(b,i){b.addEventListener('click',function(){openLb(i)})});
+  $('.x',lb).addEventListener('click',closeLb);
+  $('.pv',lb).addEventListener('click',function(){openLb(cur-1)});
+  $('.nx',lb).addEventListener('click',function(){openLb(cur+1)});
+  lb.addEventListener('click',function(e){if(e.target===lb) closeLb()});
+  document.addEventListener('keydown',function(e){
+    if(e.key==='Escape'){ if(lb.classList.contains('open')) closeLb(); else setDrawer(false); }
+    if(lb.classList.contains('open')){ if(e.key==='ArrowLeft') openLb(cur-1); if(e.key==='ArrowRight') openLb(cur+1); }
+  });
+
+  /* ---------- reveal on scroll (everything is visible unless it starts below the fold) ---------- */
+  var rv=$$('.rv');
+  if('IntersectionObserver' in window && !reduce){
+    var io=new IntersectionObserver(function(ents){
+      ents.forEach(function(en){ if(en.isIntersecting){ en.target.classList.remove('pre'); io.unobserve(en.target);} });
+    },{rootMargin:'0px 0px -8% 0px',threshold:.05});
+    rv.forEach(function(el){
+      if(el.getBoundingClientRect().top>innerHeight*0.92){ el.classList.add('pre'); io.observe(el); }
+    });
+    setTimeout(function(){rv.forEach(function(el){el.classList.remove('pre')})},9000);
+  }
+
+  /* ---------- scroll spy, progress, header label ---------- */
+  var chapters=$$('[data-ch]'), links=$$('#drawer a[data-to]');
+  var bar=$('.progress i'), mark=$('.progress em'), where=$('#where');
+  var lastCh=null;
+  function spy(){
+    var y=window.scrollY, vh=innerHeight, doc=Math.max(1,document.documentElement.scrollHeight-vh);
+    var p=Math.min(1,Math.max(0,y/doc));
+    bar.style.width=(p*100)+'%'; mark.style.left=(p*100)+'%';
+    var act=null;
+    for(var i=0;i<chapters.length;i++){ if(chapters[i].getBoundingClientRect().top<vh*0.42) act=chapters[i]; }
+    if(act!==lastCh){
+      lastCh=act;
+      var accent=act?act.getAttribute('data-ac'):'#7B314B';
+      root.style.setProperty('--ac',accent);
+      where.innerHTML=act?'<b>'+act.getAttribute('data-num')+'</b>'+act.getAttribute('data-title'):'<b>START</b>Welcome to my journal';
+      links.forEach(function(a){a.classList.toggle('on',!!act&&a.getAttribute('data-to')===act.id)});
+    }
+  }
+
+  /* ---------- vines that grow down both edges ---------- */
+  var greens=['#7FAF8C','#6FA37F','#93BF9C','#86B596','#5F9672'];
+  var blooms=['#F2A9C0','#F7D69B','#CDBBEF','#F9C3B0','#FFFFFF','#B9E0D4'];
+  function rng(seed){return function(){seed|=0;seed=seed+0x6D2B79F5|0;var t=Math.imul(seed^seed>>>15,1|seed);t=t+Math.imul(t^t>>>7,61|t)^t;return((t^t>>>14)>>>0)/4294967296}}
+  var vines=[];
+  function buildVine(side,phase,seed){
+    var el=$('.vine.'+side); if(!el) return null;
+    var H=Math.max(document.documentElement.scrollHeight,innerHeight), W=76, cx=W/2, r=rng(seed);
+    el.style.height=H+'px';
+    function xAt(y){return cx+Math.sin(y/95+phase)*15+Math.sin(y/37+phase*2)*3}
+    var d='M'+xAt(0).toFixed(1)+' 0';
+    for(var y=8;y<=H;y+=8) d+=' L'+xAt(y).toFixed(1)+' '+y;
+    var out='<path class="stem" d="'+d+'" fill="none" stroke="#7FAF8C" stroke-width="3" stroke-linecap="round"/>';
+    var items=[], alt=side==='l'?1:-1, id=0;
+    for(var yy=50;yy<H-30;yy+=52+r()*34){
+      var s=.8+r()*.75, x=xAt(yy), ang=alt*(48+r()*26)+(r()-.5)*14; alt=-alt;
+      var col=greens[Math.floor(r()*greens.length)];
+      out+='<g transform="translate('+x.toFixed(1)+' '+yy.toFixed(0)+') rotate('+ang.toFixed(0)+')"><g class="lf" data-y="'+yy+'"><use href="#leaf" width="'+(20*s).toFixed(1)+'" height="'+(36*s).toFixed(1)+'" x="'+(-10*s).toFixed(1)+'" y="'+(-36*s).toFixed(1)+'" style="color:'+col+'"/></g></g>';
+      id++;
+    }
+    for(var fy=150;fy<H-60;fy+=300+r()*160){
+      var fx=xAt(fy), off=(r()<.5?-1:1)*(22+r()*8), sz=30+r()*16, c=blooms[Math.floor(r()*blooms.length)];
+      var sym=c==='#FFFFFF'?'#daisy':'#fl';
+      out+='<g class="fl" data-y="'+fy+'"><path d="M'+fx.toFixed(1)+' '+fy+' q'+(off/2).toFixed(1)+' -10 '+off.toFixed(1)+' -18" stroke="#7FAF8C" stroke-width="2.4" fill="none" stroke-linecap="round"/><use href="'+sym+'" width="'+sz.toFixed(0)+'" height="'+sz.toFixed(0)+'" x="'+(fx+off-sz/2).toFixed(1)+'" y="'+(fy-18-sz/2).toFixed(1)+'" style="color:'+c+'"/></g>';
+    }
+    el.innerHTML='<svg width="'+W+'" height="'+H+'" viewBox="0 0 '+W+' '+H+'" aria-hidden="true">'+out+'</svg>';
+    var stem=$('.stem',el), len=stem.getTotalLength();
+    stem.style.strokeDasharray=len; stem.style.strokeDashoffset=len;
+    var its=$$('.lf,.fl',el).map(function(n){return {n:n,y:+n.getAttribute('data-y')}}).sort(function(a,b){return a.y-b.y});
+    return {el:el,stem:stem,len:len,items:its,idx:0,H:H};
+  }
+  function growVines(){
+    if(!vines.length) return;
+    var tip=window.scrollY+innerHeight*0.62;
+    vines.forEach(function(v){
+      if(!v) return;
+      var ratio=Math.min(1,tip/v.H);
+      v.stem.style.strokeDashoffset=v.len*(1-ratio);
+      while(v.idx<v.items.length&&v.items[v.idx].y<tip-6){v.items[v.idx].n.classList.add('on');v.idx++}
+      while(v.idx>0&&v.items[v.idx-1].y>tip){v.idx--;v.items[v.idx].n.classList.remove('on')}
+    });
+  }
+  function initVines(){
+    if(innerWidth<1220){vines=[];return}
+    vines=[buildVine('l',0,11),buildVine('r',2.4,29)];
+    if(reduce){vines.forEach(function(v){if(v){v.stem.style.strokeDashoffset=0;v.items.forEach(function(i){i.n.classList.add('on')})}})}
+    else growVines();
+  }
+
+  /* ---------- falling flowers (they rush down when you scroll down) ---------- */
+  var cv=$('#petals'), ctx=cv.getContext&&cv.getContext('2d');
+  var W=0,H=0,dpr=1,ps=[],sv=0,lastY=window.scrollY,lastT=0,t0=0;
+  var PAL=[['#F5B7CB','#E283A6'],['#F9DDA8','#E8B45E'],['#D3C5F0','#A98FD8'],['#C3E4D9','#7FBBAA'],['#FFFFFF','#F0CFDC'],['#FAC8B6','#EC9983']];
+  function size(){dpr=Math.min(window.devicePixelRatio||1,2);W=innerWidth;H=innerHeight;cv.width=Math.round(W*dpr);cv.height=Math.round(H*dpr);ctx.setTransform(dpr,0,0,dpr,0,0)}
+  function mk(initial,tmp){
+    var z=.55+Math.random()*.95, q=Math.random();
+    return {x:Math.random()*W,y:initial?Math.random()*H:-30-Math.random()*70,z:z,s:(6+Math.random()*8)*z,
+      vy:(16+Math.random()*24)*z,sw:10+Math.random()*26,f:.6+Math.random()*1.1,ph:Math.random()*6.28,
+      r:Math.random()*6.28,vr:(Math.random()-.5)*1.3,k:q<.5?0:q<.74?1:2,c:PAL[Math.floor(Math.random()*PAL.length)],
+      a:(W<700?.4:.55)+Math.random()*.25,tmp:!!tmp,burst:false};
+  }
+  function base(){return (W<700?7:Math.max(8,Math.min(20,Math.round(W/75))))}
+  function burst(x,y){
+    for(var i=0;i<16;i++){
+      var p=mk(false,true), a=Math.random()*6.283, v=90+Math.random()*230;
+      p.x=x;p.y=y;p.burst=true;p.vx=Math.cos(a)*v;p.vyb=Math.sin(a)*v-140;p.life=0;p.s=7+Math.random()*8;p.z=1;
+      ps.push(p);
+    }
+  }
+  function shape(p,al){
+    var r=p.s; ctx.save(); ctx.translate(p.x,p.y); ctx.rotate(p.r); ctx.globalAlpha=al;
+    if(p.k===0){
+      ctx.fillStyle=p.c[0];
+      for(var i=0;i<5;i++){ctx.rotate(1.2566);ctx.beginPath();ctx.ellipse(0,-r*.5,r*.34,r*.52,0,0,6.2832);ctx.fill()}
+      ctx.fillStyle=p.c[1];ctx.beginPath();ctx.arc(0,0,r*.2,0,6.2832);ctx.fill();
+    }else if(p.k===1){
+      ctx.fillStyle='rgba(255,255,255,.96)';ctx.strokeStyle='rgba(224,150,176,.5)';ctx.lineWidth=.6;
+      for(var j=0;j<10;j++){ctx.rotate(.6283);ctx.beginPath();ctx.ellipse(0,-r*.58,r*.14,r*.5,0,0,6.2832);ctx.fill();ctx.stroke()}
+      ctx.fillStyle='#F2C14E';ctx.beginPath();ctx.arc(0,0,r*.22,0,6.2832);ctx.fill();
+    }else{
+      ctx.fillStyle=p.c[1]==='#E283A6'?'#8DBB98':'#9CC8A6';
+      ctx.beginPath();ctx.moveTo(0,-r);ctx.bezierCurveTo(r*.8,-r*.4,r*.6,r*.5,0,r*.8);ctx.bezierCurveTo(-r*.6,r*.5,-r*.8,-r*.4,0,-r);ctx.fill();
+      ctx.strokeStyle='rgba(60,110,80,.45)';ctx.lineWidth=.7;ctx.beginPath();ctx.moveTo(0,-r*.8);ctx.lineTo(0,r*.6);ctx.stroke();
+    }
+    ctx.restore();
+  }
+  function tick(ts){
+    if(document.hidden){lastT=ts;requestAnimationFrame(tick);return}
+    var dt=Math.min(.05,(ts-lastT)/1000||.016); lastT=ts;
+    var y=window.scrollY, vel=(y-lastY)/Math.max(dt,.001); lastY=y;
+    sv+=(vel-sv)*Math.min(1,dt*7);
+    var spd=Math.abs(sv), t=ts/1000;
+    var tmpN=0,i;
+    for(i=0;i<ps.length;i++) if(ps[i].tmp) tmpN++;
+    var steady=ps.length-tmpN, need=base();
+    while(steady<need){ps.push(mk(true,false));steady++}
+    if(spd>160&&tmpN<(W<700?24:45)){ var n=Math.min(3,Math.floor(spd/260)+ (Math.random()<spd/900?1:0)); while(n--){var q=mk(false,true); if(sv<0) q.y=H+30; ps.push(q);} }
+    ctx.clearRect(0,0,W,H);
+    for(i=ps.length-1;i>=0;i--){
+      var p=ps[i];
+      if(p.burst){
+        p.life+=dt; p.x+=p.vx*dt; p.y+=p.vyb*dt; p.vyb+=420*dt; p.vx*=.985; p.r+=p.vr*dt*4;
+        if(p.life>2.6||p.y>H+40){ps.splice(i,1);continue}
+        shape(p,p.a*Math.max(0,1-p.life/2.6)); continue;
+      }
+      p.y+=(p.vy+sv*.42*p.z)*dt;
+      p.x+=Math.sin(t*p.f+p.ph)*p.sw*dt;
+      p.r+=p.vr*dt*(1+spd/500);
+      if(p.y>H+50){ if(p.tmp){ps.splice(i,1);continue} p.y=-40;p.x=Math.random()*W }
+      else if(p.y<-70){ if(p.tmp){ps.splice(i,1);continue} p.y=H+40;p.x=Math.random()*W }
+      shape(p,p.a);
+    }
+    requestAnimationFrame(tick);
+  }
+  if(ctx&&!reduce){
+    size(); window.addEventListener('resize',size);
+    document.addEventListener('pointerdown',function(e){
+      if(e.target.closest('a,button,.lb,.drawer,.top')) return;
+      burst(e.clientX,e.clientY);
+    });
+    requestAnimationFrame(function(ts){lastT=ts;requestAnimationFrame(tick)});
+  }
+
+  /* ---------- scroll loop ---------- */
+  var queued=false;
+  var lensImg=$('.lens .glass img');
+  function onScroll(){
+    if(queued) return; queued=true;
+    requestAnimationFrame(function(){
+      queued=false; spy(); growVines();
+      if(lensImg&&!reduce&&window.scrollY<900) lensImg.style.transform='scale(1.15) translateY('+(window.scrollY*-.04).toFixed(1)+'px)';
+    });
+  }
+  window.addEventListener('scroll',onScroll,{passive:true});
+  var rz;
+  function rebuild(){clearTimeout(rz);rz=setTimeout(function(){initVines();spy()},250)}
+  window.addEventListener('resize',rebuild);
+  window.addEventListener('load',function(){initVines();spy()});
+  if('ResizeObserver' in window){var lastH=0;new ResizeObserver(function(){var h=document.documentElement.scrollHeight;if(Math.abs(h-lastH)>40){lastH=h;rebuild()}}).observe(document.body)}
+  initVines(); spy();
+})();
+
+document.getElementById('totop').addEventListener('click',function(){window.scrollTo({top:0,behavior:'smooth'})});
+</script>
+
+</body></html>
